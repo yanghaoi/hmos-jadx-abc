@@ -1,0 +1,4 @@
+# MCP 桥接（harmony_mcp_server.py）运行依赖
+# 已验证版本：fastmcp 3.4.11 / httpx 0.28.1（fastmcp 4.x 未验证，暂钉 3.x）
+fastmcp>=3.0.2,<4
+httpx>=0.28.1,<1
